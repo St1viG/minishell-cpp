@@ -61,7 +61,7 @@ void ErrorHandler::handleError(BaseException& e) {
 
 
 void ErrorHandler::checkCommandElements(std::vector<std::string> elements, std::vector<int> validElements){
-    for(int i=0; i< validElements.size()-1;i++)
+    for(int i=0; i< validElements.size()-2;i++)
         if(!validElements[i] && !elements[i].empty()){
             throw InvalidElement(std::to_string(i));
         }

@@ -6,11 +6,7 @@ void Batch::execute() {
     if(!elements[3].empty())
         CmdExecutor::Instance()->batchOut = elements[3];
     std::string line;
-    if(elements.size()<5)
-        elements.insert(this->elements.begin() + 4, InputHandler::awaitArg());
-    else if(elements[4][0] != '"')
-        elements[4] = getFileContent(elements[4]);
-    ErrorHandler::checkCommandElements(elements,validElements);
+
     removeQuotationMarks(elements[4]);
     std::istringstream stream(elements[4]);
     while(std::getline(stream,line)){
@@ -25,6 +21,12 @@ void Batch::execute() {
 }
 
 Batch::Batch(const std::vector<std::string>& elements) {
-    ErrorHandler::checkCommandElements(elements,validElements);
     this->elements = elements;
+    if(elements.size()<5) {
+        this->elements.insert(this->elements.begin() + 4, InputHandler::awaitArg());
+    }
+    else if(this->elements[4][0] != '"') {
+        this->elements[4] = getFileContent(elements[4]);
+    }
+    ErrorHandler::checkCommandElements(this->elements,validElements);
 }

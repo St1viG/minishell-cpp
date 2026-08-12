@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV3_ALLCOMMANDS_H
-#define MOCKCLIV3_ALLCOMMANDS_H
+#ifndef MINISHELL_CPP_ALLCOMMANDS_H
+#define MINISHELL_CPP_ALLCOMMANDS_H
 
 #include "../include/Commands/Echo.h"
 #include "../include/Commands/Touch.h"
@@ -13,4 +13,4 @@
 #include "../include/Commands/Prompt.h"
 #include "../include/Commands/Tr.h"
 
-#endif //MOCKCLIV3_ALLCOMMANDS_H
+#endif //MINISHELL_CPP_ALLCOMMANDS_H

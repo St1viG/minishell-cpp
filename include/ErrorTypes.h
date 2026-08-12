@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV3_ERRORTYPES_H
-#define MOCKCLIV3_ERRORTYPES_H
+#ifndef MINISHELL_CPP_ERRORTYPES_H
+#define MINISHELL_CPP_ERRORTYPES_H
 
 #include <exception>
 #include <string>
@@ -127,4 +127,4 @@ private:
 
 };
 
-#endif //MOCKCLIV3_ERRORTYPES_H
+#endif //MINISHELL_CPP_ERRORTYPES_H

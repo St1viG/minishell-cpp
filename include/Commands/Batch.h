@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV2_BATCH_H
-#define MOCKCLIV2_BATCH_H
+#ifndef MINISHELL_CPP_BATCH_H
+#define MINISHELL_CPP_BATCH_H
 
 #include "../ICommand.h"
 
@@ -13,4 +13,4 @@ private:
     std::vector<std::string> elements;
     static const std::vector<int> validElements;
 };
-#endif //MOCKCLIV2_BATCH_H
+#endif //MINISHELL_CPP_BATCH_H

@@ -1,9 +1,9 @@
 cmake_minimum_required(VERSION 3.27)
-project(mockCliv3)
+project(minishell-cpp)
 
 set(CMAKE_CXX_STANDARD 17)
 
-add_executable(mockCliv3 main.cpp
+add_executable(minishell-cpp main.cpp
         include/InputHandler.h
         src/inputHandler.cpp
         include/Parser.h

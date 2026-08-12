@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV2_DATE_H
-#define MOCKCLIV2_DATE_H
+#ifndef MINISHELL_CPP_DATE_H
+#define MINISHELL_CPP_DATE_H
 
 #include <iomanip>
 
@@ -15,4 +15,4 @@ private:
     std::string outputFile;
     static const std::vector<int> validElements;
 };
-#endif //MOCKCLIV2_DATE_H
+#endif //MINISHELL_CPP_DATE_H

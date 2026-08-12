@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV2_FILEMANIPULATION_H
-#define MOCKCLIV2_FILEMANIPULATION_H
+#ifndef MINISHELL_CPP_FILEMANIPULATION_H
+#define MINISHELL_CPP_FILEMANIPULATION_H
 
 #include <iostream>
 #include <fstream>
@@ -22,4 +22,4 @@ void outputInFile(std::string&filename, const std::string& text);
 
 std::string getFileContent(const std::string& filename);
 
-#endif //MOCKCLIV2_FILEMANIPULATION_H
+#endif //MINISHELL_CPP_FILEMANIPULATION_H

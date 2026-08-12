@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV3_ERRORHANDLER_H
-#define MOCKCLIV3_ERRORHANDLER_H
+#ifndef MINISHELL_CPP_ERRORHANDLER_H
+#define MINISHELL_CPP_ERRORHANDLER_H
 
 #include <iostream>
 
@@ -24,4 +24,4 @@ private:
     bool loop = true;
 };
 
-#endif //MOCKCLIV3_ERRORHANDLER_H
+#endif //MINISHELL_CPP_ERRORHANDLER_H

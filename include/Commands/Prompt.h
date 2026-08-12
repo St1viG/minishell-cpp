@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV2_PROMPT_H
-#define MOCKCLIV2_PROMPT_H
+#ifndef MINISHELL_CPP_PROMPT_H
+#define MINISHELL_CPP_PROMPT_H
 
 #include "../ICommand.h"
 
@@ -13,4 +13,4 @@ private:
     std::string newCmdPrompt;
     static const std::vector<int> validElements;
 };
-#endif //MOCKCLIV2_PROMPT_H
+#endif //MINISHELL_CPP_PROMPT_H

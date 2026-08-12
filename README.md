@@ -1,4 +1,4 @@
-# mockCLI v3
+# minishell-cpp
 
 A Unix-style command-line interpreter written in C++17, built around object-oriented design
 principles. It implements its own lexer, parser, command dispatcher and error hierarchy, and
@@ -63,7 +63,7 @@ cmake --build build
 ### Run
 
 ```bash
-./build/mockCliv3
+./build/minishell-cpp
 ```
 
 The shell starts with the default prompt `$` and reads one command per line.
@@ -551,7 +551,7 @@ error text honours an active batch output file and lands in the log rather than 
 ## Project layout
 
 ```
-mockCliv3/
+minishell-cpp/
 ├── CMakeLists.txt
 ├── main.cpp                     REPL loop and top-level exception handling
 ├── include/

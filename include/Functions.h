@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV3_FUNCTIONS_H
-#define MOCKCLIV3_FUNCTIONS_H
+#ifndef MINISHELL_CPP_FUNCTIONS_H
+#define MINISHELL_CPP_FUNCTIONS_H
 
 #include <iostream>
 
@@ -14,4 +14,4 @@ void removeQuotationMarks(std::string& s);
 
 [[nodiscard]] bool aloneDot(const std::string& line, const int& pos);
 
-#endif //MOCKCLIV3_FUNCTIONS_H
+#endif //MINISHELL_CPP_FUNCTIONS_H

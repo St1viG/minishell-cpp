@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV3_IHANDLER_H
-#define MOCKCLIV3_IHANDLER_H
+#ifndef MINISHELL_CPP_IHANDLER_H
+#define MINISHELL_CPP_IHANDLER_H
 
 #include<iostream>
 #include<string>
@@ -24,4 +24,4 @@ private:
     std::string cmdPrompt = "$";
 };
 
-#endif //MOCKCLIV2_IHANDLER_H
+#endif //MINISHELL_CPP_IHANDLER_H

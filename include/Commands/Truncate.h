@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV2_TRUNCATE_H
-#define MOCKCLIV2_TRUNCATE_H
+#ifndef MINISHELL_CPP_TRUNCATE_H
+#define MINISHELL_CPP_TRUNCATE_H
 
 #include "../ICommand.h"
 
@@ -13,4 +13,4 @@ private:
     std::string fileName;
     static const std::vector<int> validElements;
 };
-#endif //MOCKCLIV2_TRUNCATE_H
+#endif //MINISHELL_CPP_TRUNCATE_H

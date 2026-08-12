@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV3_ECHO_H
-#define MOCKCLIV3_ECHO_H
+#ifndef MINISHELL_CPP_ECHO_H
+#define MINISHELL_CPP_ECHO_H
 
 #include "../ICommand.h"
 
@@ -13,4 +13,4 @@ private:
     std::vector<std::string> elements;
     static const std::vector<int> validElements;
 };
-#endif //MOCKCLIV3_ECHO_H
+#endif //MINISHELL_CPP_ECHO_H

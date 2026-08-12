@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV2_WC_H
-#define MOCKCLIV2_WC_H
+#ifndef MINISHELL_CPP_WC_H
+#define MINISHELL_CPP_WC_H
 
 #include "../ICommand.h"
 
@@ -13,4 +13,4 @@ private:
     std::vector<std::string> elements;
     static const std::vector<int> validElements;
 };
-#endif //MOCKCLIV2_WC_H
+#endif //MINISHELL_CPP_WC_H

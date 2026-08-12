@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV3_ICOMMAND_H
-#define MOCKCLIV3_ICOMMAND_H
+#ifndef MINISHELL_CPP_ICOMMAND_H
+#define MINISHELL_CPP_ICOMMAND_H
 
 #include <iostream>
 
@@ -12,4 +12,4 @@ public:
     virtual void execute()=0;
 };
 
-#endif //MOCKCLIV3_ICOMMAND_H
+#endif //MINISHELL_CPP_ICOMMAND_H

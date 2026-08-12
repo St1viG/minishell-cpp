@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV3_TR_H
-#define MOCKCLIV3_TR_H
+#ifndef MINISHELL_CPP_TR_H
+#define MINISHELL_CPP_TR_H
 
 #include <regex>
 
@@ -15,4 +15,4 @@ private:
     std::vector<std::string> elements;
     static const std::vector<int> validElements;
 };
-#endif //MOCKCLIV3_ECHO_H
+#endif //MINISHELL_CPP_TR_H

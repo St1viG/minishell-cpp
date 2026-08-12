@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV3_CMDEXECUTOR_H
-#define MOCKCLIV3_CMDEXECUTOR_H
+#ifndef MINISHELL_CPP_CMDEXECUTOR_H
+#define MINISHELL_CPP_CMDEXECUTOR_H
 
 #include <iostream>
 
@@ -28,4 +28,4 @@ private:
     std::string pipeInOut;
 };
 
-#endif //MOCKCLIV3_CMDEXECUTOR_H
+#endif //MINISHELL_CPP_CMDEXECUTOR_H

@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV2_TOUCH_H
-#define MOCKCLIV2_TOUCH_H
+#ifndef MINISHELL_CPP_TOUCH_H
+#define MINISHELL_CPP_TOUCH_H
 
 #include "../ICommand.h"
 
@@ -13,4 +13,4 @@ private:
     std::string fileName;
     static const std::vector<int> validElements;
 };
-#endif //MOCKCLIV2_TOUCH_H
+#endif //MINISHELL_CPP_TOUCH_H

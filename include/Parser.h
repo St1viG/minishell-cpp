@@ -1,5 +1,5 @@
-#ifndef MOCKCLIV3_PARSER_H
-#define MOCKCLIV3_PARSER_H
+#ifndef MINISHELL_CPP_PARSER_H
+#define MINISHELL_CPP_PARSER_H
 
 #include<iostream>
 #include<sstream>
@@ -15,4 +15,4 @@ public:
 
 };
 
-#endif //MOCKCLIV3_PARSER_H
+#endif //MINISHELL_CPP_PARSER_H
